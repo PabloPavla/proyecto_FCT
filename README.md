@@ -25,11 +25,17 @@ Este proyecto contiene el backend API REST en PHP para gestionar una biblioteca.
 php -S localhost:8000
 ```
 
-### Credenciales iniciales
+### Credenciales administrador
 
 - Usuario: `admin`
 - Contraseña: `admin123`
 - Rol: `bibliotecario`
+
+### Credenciales usuario ejemplo
+
+- Usuario: `Prueba1`
+- Contraseña: `123`
+- Rol: `lector`
 
 ## API REST
 
