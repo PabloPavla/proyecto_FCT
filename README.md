@@ -24,6 +24,11 @@ Este proyecto contiene el backend API REST en PHP para gestionar una biblioteca.
 ```powershell
 php -S localhost:8000
 ```
+3. En otro terminal
+   
+```powershell
+pythom app\main.py
+```
 
 ### Credenciales administrador
 
